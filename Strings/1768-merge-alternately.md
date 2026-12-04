@@ -1,5 +1,7 @@
 # 1768. Merge Strings Alternately
 
-Accepted per LeetCode profile, December 3, 2026. Exact accepted code unavailable.
+[Accepted submission](https://leetcode.com/submissions/detail/2204313675/) — 108/108 tests.
 
-Earlier practice used character arrays and alternating index expressions 2*i and 2*i+1. Concepts: unequal string lengths, array bounds, and distinguishing lengths from strings. Final submission complexity is unverified.
+[Original C++ code](1768-merge-alternately.cpp)
+
+Uses character arrays, alternating index expressions, and a final pass to remove null entries.
