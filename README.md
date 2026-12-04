@@ -1,18 +1,18 @@
 # LeetCode C++
 
-C++ algorithm practice and learning notes.
+Practicing C++ and problem solving.
 
-## Progress
+6 solved — 5 Easy, 1 Medium
 
-6 accepted problems as of December 3, 2026 (5 Easy, 1 Medium).
+| Problem | Time | Space |
+|---|---|---|
+| [Two Sum](Arrays/001-two-sum.cpp) | O(n²) | O(1) |
+| [Palindrome Number](Math/009-palindrome-number.cpp) | O(log n) | O(1) |
+| [Reverse Words](Strings/151-reverse-words.cpp) | O(n) | O(n) |
+| [GCD of Strings](Strings/1071-gcd-of-strings.cpp) | O(min(n,m) × (n+m)) | O(min(n,m)) |
+| [Kids With Candies](Arrays/1431-kids-with-candies.cpp) | O(n²) | O(n) |
+| [Merge Strings Alternately](Strings/1768-merge-alternately.cpp) | O(n+m) | O(1)* |
 
-| # | Problem | Difficulty | C++ |
-|---|---|---|---|
-| 1 | Two Sum | Easy | [Code](Arrays/001-two-sum.cpp) |
-| 9 | Palindrome Number | Easy | [Code](Math/009-palindrome-number.cpp) |
-| 151 | Reverse Words in a String | Medium | [Code](Strings/151-reverse-words.cpp) |
-| 1071 | Greatest Common Divisor of Strings | Easy | [Code](Strings/1071-gcd-of-strings.cpp) |
-| 1431 | Kids With the Greatest Number of Candies | Easy | [Code](Arrays/1431-kids-with-candies.cpp) |
-| 1768 | Merge Strings Alternately | Easy | [Code](Strings/1768-merge-alternately.cpp) |
+*Merge uses fixed-size arrays. Space excludes the returned answer.
 
-Four solutions (1, 1071, 1431, 1768) are copied from the accepted LeetCode submission pages. Problem 9 is archived from previously shared code; problem 151 is a reconstruction of the initial accepted approach.
+Reverse Words is reconstructed from the first accepted version; Palindrome Number is from previously saved code.
