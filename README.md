@@ -1,6 +1,6 @@
 # LeetCode C++
 
-Practicing C++ and problem solving.
+Practicing C++ and problem solving. https://leetcode.com/u/thinm1nt/
 
 6 solved — 5 Easy, 1 Medium
 
