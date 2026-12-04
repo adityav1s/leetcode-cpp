@@ -15,4 +15,4 @@ C++ algorithm practice and learning notes.
 | 1431 | Kids With the Greatest Number of Candies | Easy |
 | 1768 | Merge Strings Alternately | Easy |
 
-Exact submissions are archived where available; other entries contain practice notes.
+
