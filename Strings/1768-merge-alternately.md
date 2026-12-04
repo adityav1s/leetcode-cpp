@@ -1,7 +1,6 @@
-# 1768. Merge Strings Alternately
+# Merge Strings Alternately
 
-[Accepted submission](https://leetcode.com/submissions/detail/2204313675/) — 108/108 tests.
-
-[Original C++ code](1768-merge-alternately.cpp)
-
-Uses character arrays, alternating index expressions, and a final pass to remove null entries.
+- Time: O(n+m)
+- Space: O(1) with fixed-size arrays, excluding the answer.
+- Use 2*i and 2*i+1 to alternate characters.
+- Remember to handle different string lengths.
