@@ -1,5 +1,7 @@
 # 1. Two Sum
 
-Accepted per LeetCode profile, December 3, 2026. Exact accepted code unavailable.
+[Accepted submission](https://leetcode.com/submissions/detail/2203442727/) — 66/66 tests.
 
-Practiced brute force using pairs of indices. Brute force takes O(n²) time and O(1) auxiliary space. Hash maps were discussed later; no independent hash-map solution is recorded.
+[Original C++ code](001-two-sum.cpp)
+
+Nested loops compare pairs of indices. Time: O(n²); auxiliary space: O(1).
