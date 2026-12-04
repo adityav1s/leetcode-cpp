@@ -1,7 +1,6 @@
-# 1431. Kids With the Greatest Number of Candies
+# Kids With Candies
 
-[Accepted submission](https://leetcode.com/submissions/detail/2207756211/) — 103/103 tests.
-
-[Original C++ code](1431-kids-with-candies.cpp)
-
-Copies candy counts, adds extra candies, and compares each updated count against the original counts using nested loops. Time: O(n²); auxiliary space: O(n).
+- Time: O(n²)
+- Space: O(n)
+- Compare each updated candy count with the original counts.
+- Could improve by finding the maximum first.
