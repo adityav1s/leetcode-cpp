@@ -1,3 +1,7 @@
 # 1071. Greatest Common Divisor of Strings
 
-Accepted per LeetCode profile, December 3, 2026. Exact submitted code and approach unavailable.
+[Accepted submission](https://leetcode.com/submissions/detail/2206024011/) — 129/129 tests.
+
+[Original C++ code](1071-gcd-of-strings.cpp)
+
+Tests candidate prefixes of increasing length against consecutive substrings of both input strings and retains the longest matching prefix.
