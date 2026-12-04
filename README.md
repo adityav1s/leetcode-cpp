@@ -1,6 +1,7 @@
 # LeetCode C++
 
 C++ algorithm practice and learning notes.
+https://leetcode.com/u/thinm1nt/
 
 ## Progress
 
