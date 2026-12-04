@@ -1,7 +1,5 @@
-# 1. Two Sum
+# Two Sum
 
-[Accepted submission](https://leetcode.com/submissions/detail/2203442727/) — 66/66 tests.
-
-[Original C++ code](001-two-sum.cpp)
-
-Nested loops compare pairs of indices. Time: O(n²); auxiliary space: O(1).
+- Time: O(n²)
+- Space: O(1)
+- Check pairs using two loops. Make sure the indices are different.
